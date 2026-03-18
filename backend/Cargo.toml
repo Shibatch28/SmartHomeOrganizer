@@ -1,0 +1,14 @@
+[dependencies]
+# Web Server
+axum = "0.7"
+tokio = { version = "1.0", features = ["full"] }
+
+# Matter protocol
+rs-matter = "0.1" # Implementation of Matter stack
+
+# 型共有の魔法
+specta = { version = "2.0", features = ["typescript"] }
+rspc = { version = "0.1", features = ["specta"] }
+
+# シリアライズ
+serde = { version = "1.0", features = ["derive"] }
